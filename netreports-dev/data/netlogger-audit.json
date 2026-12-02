@@ -1,10 +1,10 @@
 {
   "source_type": "Original NetLogger CheckIns exports and approved manual records",
   "batch_status": "Uploads complete; gap review in progress",
-  "source_file_count": 170,
-  "matched_export_count": 157,
-  "net_count": 167,
-  "checkin_count": 1785,
+  "source_file_count": 171,
+  "matched_export_count": 158,
+  "net_count": 168,
+  "checkin_count": 1801,
   "screenshot_net_dates": 162,
   "missing_native_dates": [
     "2023-09-06",
@@ -42,7 +42,8 @@
     "2026-11-03",
     "2026-11-10",
     "2026-11-17",
-    "2026-11-24"
+    "2026-11-24",
+    "2026-12-01"
   ],
   "possibly_early_snapshots": [
     {
@@ -604,6 +605,11 @@
       "date": "2026-11-17",
       "source_file": "CheckInsOn11-17-2026-23-56.log",
       "source_time_et": "18:56"
+    },
+    {
+      "date": "2026-12-01",
+      "source_file": "CheckInsOn12-02-2026-00-08.log",
+      "source_time_et": "19:08"
     }
   ],
   "quarantined_exports": [
@@ -705,6 +711,13 @@
       "conflicting_rows": false
     }
   ],
-  "parse_warnings": [],
+  "parse_warnings": [
+    {
+      "file": "CheckInsOn12-02-2026-00-08.log",
+      "warnings": [
+        "Line 3: unrecognized callsign format"
+      ]
+    }
+  ],
   "limitations": "Native NetLogger logs are authoritative when available. Manually reconstructed check-ins come exclusively from the user-approved CSV and are never auto-generated from OCR. UTC log timestamps are mapped to Eastern net dates. Off-schedule files remain quarantined (historical Wednesday nets from August to November 2023 are accepted); after the final screenshot date, Tuesday NetLogger logs are published without screenshot files. Early snapshots may be incomplete."
 }

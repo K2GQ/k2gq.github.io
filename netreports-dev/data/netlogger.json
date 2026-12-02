@@ -1684,6 +1684,16 @@
       "other_exports": 0,
       "source_warning_count": 0,
       "source": "NetLogger original check-in file"
+    },
+    {
+      "date": "2026-12-01",
+      "checkin_count": 16,
+      "source_file": "CheckInsOn12-02-2026-00-08.log",
+      "source_time_et": "19:08",
+      "possibly_early_snapshot": true,
+      "other_exports": 0,
+      "source_warning_count": 1,
+      "source": "NetLogger original check-in file"
     }
   ],
   "checkins": [
@@ -21321,11 +21331,187 @@
       "state": "",
       "country": "New Zealand",
       "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-01",
+      "number": 1,
+      "callsign": "KB2SUL",
+      "name": "Maurice A Naraine",
+      "city": "ORANGE",
+      "county": "Essex",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "RF - TXA"
+    },
+    {
+      "date": "2026-12-01",
+      "number": 2,
+      "callsign": "KD2DMO",
+      "name": "Mar Christiano",
+      "city": "Summit",
+      "county": "Union",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-01",
+      "number": 3,
+      "callsign": "KD2VLP'",
+      "name": "Allan C Spera",
+      "city": "South Orange",
+      "county": "Essex",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-01",
+      "number": 4,
+      "callsign": "KB0VFJ",
+      "name": "Bjorn B Gott",
+      "city": "Inver Grove Heights",
+      "county": "Dakota",
+      "state": "MN",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-01",
+      "number": 5,
+      "callsign": "KA2PUN",
+      "name": "Matt Couper",
+      "city": "Pittsfield",
+      "county": "Berkshire",
+      "state": "MA",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-01",
+      "number": 6,
+      "callsign": "KC2NJ",
+      "name": "Mike  Abbey",
+      "city": "Short Hills",
+      "county": "Essex",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "RF - TXA"
+    },
+    {
+      "date": "2026-12-01",
+      "number": 7,
+      "callsign": "KE2KE",
+      "name": "Richard C Schonberg",
+      "city": "Mendham",
+      "county": "Morris",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "RF - TXA"
+    },
+    {
+      "date": "2026-12-01",
+      "number": 8,
+      "callsign": "KE2HPS",
+      "name": "Todd M Gutnick",
+      "city": "South Orange",
+      "county": "Essex",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-01",
+      "number": 9,
+      "callsign": "WB2GZL",
+      "name": "Jerry Scola",
+      "city": "Lincoln Park",
+      "county": "Morris",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-01",
+      "number": 10,
+      "callsign": "N2RCP",
+      "name": "John J Milarski",
+      "city": "ORANGE",
+      "county": "Essex",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "RF - TXA"
+    },
+    {
+      "date": "2026-12-01",
+      "number": 11,
+      "callsign": "KE2GVV",
+      "name": "Steve Giampaolo",
+      "city": "Livingston",
+      "county": "Essex",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "RF - TXA"
+    },
+    {
+      "date": "2026-12-01",
+      "number": 12,
+      "callsign": "VE9KTW",
+      "name": "Kyle White",
+      "city": "ST STEPHEN",
+      "county": "",
+      "state": "NB",
+      "country": "Canada",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-01",
+      "number": 13,
+      "callsign": "KC2QLE",
+      "name": "Werner J Staehle",
+      "city": "West Caldwell",
+      "county": "Essex",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-01",
+      "number": 14,
+      "callsign": "W2ILL",
+      "name": "Will Donaway",
+      "city": "Verona",
+      "county": "Essex",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-01",
+      "number": 15,
+      "callsign": "KE9DFF",
+      "name": "Evan Thomas",
+      "city": "Milton",
+      "county": "Rock",
+      "state": "WI",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-01",
+      "number": 16,
+      "callsign": "KE0KYA",
+      "name": "John L Mc Dowell",
+      "city": "WICHITA",
+      "county": "Sedgwick",
+      "state": "KS",
+      "country": "United States",
+      "remarks": "EchoLink"
     }
   ],
   "source_counts": {
-    "native_nets": 156,
-    "native_checkins": 1719,
+    "native_nets": 157,
+    "native_checkins": 1735,
     "manual_nets": 11,
     "manual_checkins": 66
   }
