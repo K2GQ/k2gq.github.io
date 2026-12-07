@@ -711,13 +711,6 @@
       "conflicting_rows": false
     }
   ],
-  "parse_warnings": [
-    {
-      "file": "CheckInsOn12-02-2026-00-08.log",
-      "warnings": [
-        "Line 3: unrecognized callsign format"
-      ]
-    }
-  ],
+  "parse_warnings": [],
   "limitations": "Native NetLogger logs are authoritative when available. Manually reconstructed check-ins come exclusively from the user-approved CSV and are never auto-generated from OCR. UTC log timestamps are mapped to Eastern net dates. Off-schedule files remain quarantined (historical Wednesday nets from August to November 2023 are accepted); after the final screenshot date, Tuesday NetLogger logs are published without screenshot files. Early snapshots may be incomplete."
 }

@@ -1692,7 +1692,7 @@
       "source_time_et": "19:08",
       "possibly_early_snapshot": true,
       "other_exports": 0,
-      "source_warning_count": 1,
+      "source_warning_count": 0,
       "source": "NetLogger original check-in file"
     }
   ],
@@ -21357,7 +21357,7 @@
     {
       "date": "2026-12-01",
       "number": 3,
-      "callsign": "KD2VLP'",
+      "callsign": "KD2VLP",
       "name": "Allan C Spera",
       "city": "South Orange",
       "county": "Essex",
