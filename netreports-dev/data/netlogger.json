@@ -1694,6 +1694,16 @@
       "other_exports": 0,
       "source_warning_count": 0,
       "source": "NetLogger original check-in file"
+    },
+    {
+      "date": "2026-12-08",
+      "checkin_count": 16,
+      "source_file": "CheckInsOn12-08-2026-23-51.log",
+      "source_time_et": "18:51",
+      "possibly_early_snapshot": true,
+      "other_exports": 0,
+      "source_warning_count": 0,
+      "source": "NetLogger original check-in file"
     }
   ],
   "checkins": [
@@ -21507,11 +21517,187 @@
       "state": "KS",
       "country": "United States",
       "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-08",
+      "number": 1,
+      "callsign": "KB2SUL",
+      "name": "Maurice A Naraine",
+      "city": "ORANGE",
+      "county": "Essex",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "RF - TXA"
+    },
+    {
+      "date": "2026-12-08",
+      "number": 2,
+      "callsign": "KD2ZZT",
+      "name": "Everton I Henriques",
+      "city": "Bloomfield",
+      "county": "Essex",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-08",
+      "number": 3,
+      "callsign": "KD2VLP",
+      "name": "Allan C Spera",
+      "city": "South Orange",
+      "county": "Essex",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-08",
+      "number": 4,
+      "callsign": "KE2EPN",
+      "name": "Sofia Babaytseva",
+      "city": "Staten Island",
+      "county": "Richmond",
+      "state": "NY",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-08",
+      "number": 5,
+      "callsign": "N2MVK",
+      "name": "Paul Molinari",
+      "city": "Medford",
+      "county": "Burlington",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-08",
+      "number": 6,
+      "callsign": "KE2IAP",
+      "name": "Sergi Dura",
+      "city": "Staten Island",
+      "county": "Richmond",
+      "state": "NY",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-08",
+      "number": 7,
+      "callsign": "KD2DMO",
+      "name": "Mar Christiano",
+      "city": "Summit",
+      "county": "Union",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-08",
+      "number": 8,
+      "callsign": "KC2NJ",
+      "name": "Mike Abbey",
+      "city": "Short Hills",
+      "county": "Essex",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "RF - TXA"
+    },
+    {
+      "date": "2026-12-08",
+      "number": 9,
+      "callsign": "KE2KE",
+      "name": "Richard C Schonberg",
+      "city": "Mendham",
+      "county": "Morris",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "RF - TXA"
+    },
+    {
+      "date": "2026-12-08",
+      "number": 10,
+      "callsign": "K2AUF",
+      "name": "Bob Calandra",
+      "city": "ELIZABETH",
+      "county": "Union",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-08",
+      "number": 11,
+      "callsign": "KE2JIZ",
+      "name": "Jason Halverson",
+      "city": "Harrison",
+      "county": "Hudson",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "RF - TXA"
+    },
+    {
+      "date": "2026-12-08",
+      "number": 12,
+      "callsign": "N2BP",
+      "name": "Ryan N Tolboom",
+      "city": "Hightstown",
+      "county": "Mercer",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "RF - MFF"
+    },
+    {
+      "date": "2026-12-08",
+      "number": 13,
+      "callsign": "K2SKD",
+      "name": "Steve Dini",
+      "city": "Jersey City",
+      "county": "Hudson",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-08",
+      "number": 14,
+      "callsign": "KC2QLE",
+      "name": "Werner J Staehle",
+      "city": "West Caldwell",
+      "county": "Essex",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-08",
+      "number": 15,
+      "callsign": "W2ILL",
+      "name": "Will Donaway",
+      "city": "Verona",
+      "county": "Essex",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-08",
+      "number": 16,
+      "callsign": "N2RCP",
+      "name": "John J Milarski",
+      "city": "ORANGE",
+      "county": "Essex",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "RF - TXA"
     }
   ],
   "source_counts": {
-    "native_nets": 157,
-    "native_checkins": 1735,
+    "native_nets": 158,
+    "native_checkins": 1751,
     "manual_nets": 11,
     "manual_checkins": 66
   }
