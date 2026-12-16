@@ -1707,7 +1707,7 @@
     },
     {
       "date": "2026-12-15",
-      "checkin_count": 21,
+      "checkin_count": 22,
       "source_file": "CheckInsOn12-16-2026-00-42.log",
       "source_time_et": "19:42",
       "possibly_early_snapshot": true,
@@ -21934,11 +21934,22 @@
       "state": "NJ",
       "country": "United States",
       "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-15",
+      "number": 22,
+      "callsign": "NE2S",
+      "name": "CJ Melhorn",
+      "city": "Livingston",
+      "county": "Essex",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "RF - TXA"
     }
   ],
   "source_counts": {
     "native_nets": 159,
-    "native_checkins": 1772,
+    "native_checkins": 1773,
     "manual_nets": 11,
     "manual_checkins": 66
   }
