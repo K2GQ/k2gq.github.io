@@ -1704,6 +1704,16 @@
       "other_exports": 0,
       "source_warning_count": 0,
       "source": "NetLogger original check-in file"
+    },
+    {
+      "date": "2026-12-15",
+      "checkin_count": 21,
+      "source_file": "CheckInsOn12-16-2026-00-42.log",
+      "source_time_et": "19:42",
+      "possibly_early_snapshot": true,
+      "other_exports": 0,
+      "source_warning_count": 0,
+      "source": "NetLogger original check-in file"
     }
   ],
   "checkins": [
@@ -21693,11 +21703,242 @@
       "state": "NJ",
       "country": "United States",
       "remarks": "RF - TXA"
+    },
+    {
+      "date": "2026-12-15",
+      "number": 1,
+      "callsign": "KB2SUL",
+      "name": "Maurice A Naraine",
+      "city": "ORANGE",
+      "county": "Essex",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "RF - TXA"
+    },
+    {
+      "date": "2026-12-15",
+      "number": 2,
+      "callsign": "K5YNU",
+      "name": "Florin Moza",
+      "city": "Conroe",
+      "county": "Montgomery",
+      "state": "TX",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-15",
+      "number": 3,
+      "callsign": "KE2DXH",
+      "name": "Jonathan B St Juste",
+      "city": "Staten Island",
+      "county": "Richmond",
+      "state": "NY",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-15",
+      "number": 4,
+      "callsign": "K2AUF",
+      "name": "Robert A Calandra",
+      "city": "ELIZABETH",
+      "county": "Union",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-15",
+      "number": 5,
+      "callsign": "W3RDM",
+      "name": "Robert D Martindill Iii",
+      "city": "Ellicott City",
+      "county": "Howard",
+      "state": "MD",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-15",
+      "number": 6,
+      "callsign": "KE2JPT",
+      "name": "Danielle Dubov",
+      "city": "Brooklyn",
+      "county": "Kings",
+      "state": "NY",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-15",
+      "number": 7,
+      "callsign": "KA2PUN",
+      "name": "Matthew Couper",
+      "city": "Pittsfield",
+      "county": "Berkshire",
+      "state": "MA",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-15",
+      "number": 8,
+      "callsign": "N6LTU",
+      "name": "Douglas B Thompson",
+      "city": "Washoe Valley",
+      "county": "Washoe",
+      "state": "NV",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-15",
+      "number": 9,
+      "callsign": "KD2ZZT",
+      "name": "Everton I Henriques",
+      "city": "Bloomfield",
+      "county": "Essex",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-15",
+      "number": 10,
+      "callsign": "N2RCP",
+      "name": "John J Milarski",
+      "city": "ORANGE",
+      "county": "Essex",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "RF - TXA"
+    },
+    {
+      "date": "2026-12-15",
+      "number": 11,
+      "callsign": "W2LGY",
+      "name": "Mark J Hari",
+      "city": "Randolph",
+      "county": "Morris",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "RF - TXA"
+    },
+    {
+      "date": "2026-12-15",
+      "number": 12,
+      "callsign": "N2KB",
+      "name": "Ira M Lipson",
+      "city": "Whippany",
+      "county": "Morris",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "RF - TXA"
+    },
+    {
+      "date": "2026-12-15",
+      "number": 13,
+      "callsign": "KE2HPS",
+      "name": "Todd M Gutnick",
+      "city": "South Orange",
+      "county": "Essex",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "RF - TXA"
+    },
+    {
+      "date": "2026-12-15",
+      "number": 14,
+      "callsign": "KC2NJ",
+      "name": "Michael A Abbey",
+      "city": "Short Hills",
+      "county": "Essex",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "RF - TXA"
+    },
+    {
+      "date": "2026-12-15",
+      "number": 15,
+      "callsign": "KD2VLP",
+      "name": "Allan C Spera",
+      "city": "South Orange",
+      "county": "Essex",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-15",
+      "number": 16,
+      "callsign": "W2ILL",
+      "name": "William Donaway",
+      "city": "Verona",
+      "county": "Essex",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-15",
+      "number": 17,
+      "callsign": "KC2QLE",
+      "name": "Werner J Staehle",
+      "city": "West Caldwell",
+      "county": "Essex",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-15",
+      "number": 18,
+      "callsign": "KE2GVV",
+      "name": "Steven C Giampaolo",
+      "city": "Livingston",
+      "county": "Essex",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "RF - TXA"
+    },
+    {
+      "date": "2026-12-15",
+      "number": 19,
+      "callsign": "WB2KLF",
+      "name": "Barry L Hampton",
+      "city": "PISCATAWAY",
+      "county": "Middlesex",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-15",
+      "number": 20,
+      "callsign": "AK6NS",
+      "name": "Ray Elliott",
+      "city": "AUBURN",
+      "county": "Placer",
+      "state": "CA",
+      "country": "United States",
+      "remarks": "EchoLink"
+    },
+    {
+      "date": "2026-12-15",
+      "number": 21,
+      "callsign": "K2SKD",
+      "name": "Stephen Dini",
+      "city": "Jersey City",
+      "county": "Hudson",
+      "state": "NJ",
+      "country": "United States",
+      "remarks": "EchoLink"
     }
   ],
   "source_counts": {
-    "native_nets": 158,
-    "native_checkins": 1751,
+    "native_nets": 159,
+    "native_checkins": 1772,
     "manual_nets": 11,
     "manual_checkins": 66
   }
