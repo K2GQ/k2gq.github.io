@@ -10,6 +10,8 @@ tags: [holiday,dinner,party,pizza]
 
 On Wednesday, December 16th, 2026, members of the Roseland Amateur Radio Club gathered at Frank's Pizza in Roseland at 7 PM for the club's annual holiday party and December meeting.
 
+The evening was chilly and breezy, with temperatures around 37–38°F at the 7 PM gathering, following a rainy start to the day. It was a welcome evening to spend indoors with friends.
+
 As in previous years, the evening combined a brief club meeting with an informal holiday dinner. It was an opportunity to catch up with fellow members, reflect on the year's activities, and look ahead to another year of amateur radio.
 
 With the club meeting out of the way, the evening turned to good food and conversation. Members enjoyed a variety of pizzas, appetizers, and Italian dishes, with plenty of time to exchange stories, discuss amateur radio, and enjoy one another's company. A decorated cake provided a sweet finish to the meal.
