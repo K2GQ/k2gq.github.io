@@ -226,38 +226,38 @@ html.rarc-holiday-modal-open { overflow: hidden; }
   <a class="rarc-holiday-tile rarc-holiday-wide" href="/assets/img/2026-dec-holiday/20261216_191048.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Frank's Pizza storefront on the evening of the party">
     <img src="/assets/img/2026-dec-holiday/20261216_191048.jpg" alt="Frank's Pizza storefront on the evening of the party" width="4000" height="2252" loading="lazy" decoding="async">
   </a>
-  <a class="rarc-holiday-tile rarc-holiday-wide" href="/assets/img/2026-dec-holiday/20261216_191124.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Two attendees seated together">
-    <img src="/assets/img/2026-dec-holiday/20261216_191124.jpg" alt="Two attendees seated together" width="4000" height="2252" loading="lazy" decoding="async">
+  <a class="rarc-holiday-tile rarc-holiday-wide" href="/assets/img/2026-dec-holiday/20261216_191124.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Ron and Bob">
+    <img src="/assets/img/2026-dec-holiday/20261216_191124.jpg" alt="Ron and Bob" width="4000" height="2252" loading="lazy" decoding="async">
   </a>
-  <a class="rarc-holiday-tile rarc-holiday-portrait" href="/assets/img/2026-dec-holiday/20261216_184838.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Club member seated at Frank's Pizza">
-    <img src="/assets/img/2026-dec-holiday/20261216_184838.jpg" alt="Club member seated at Frank's Pizza" width="2252" height="4000" loading="lazy" decoding="async">
+  <a class="rarc-holiday-tile rarc-holiday-portrait" href="/assets/img/2026-dec-holiday/20261216_184838.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Jim">
+    <img src="/assets/img/2026-dec-holiday/20261216_184838.jpg" alt="Jim" width="2252" height="4000" loading="lazy" decoding="async">
   </a>
-  <a class="rarc-holiday-tile rarc-holiday-portrait" href="/assets/img/2026-dec-holiday/20261216_184945.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Portrait of a club member at the restaurant">
-    <img src="/assets/img/2026-dec-holiday/20261216_184945.jpg" alt="Portrait of a club member at the restaurant" width="2252" height="4000" loading="lazy" decoding="async">
+  <a class="rarc-holiday-tile rarc-holiday-portrait" href="/assets/img/2026-dec-holiday/20261216_184945.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Jim">
+    <img src="/assets/img/2026-dec-holiday/20261216_184945.jpg" alt="Jim" width="2252" height="4000" loading="lazy" decoding="async">
   </a>
-  <a class="rarc-holiday-tile rarc-holiday-portrait" href="/assets/img/2026-dec-holiday/20261216_185543.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Club member arriving for the holiday gathering">
-    <img src="/assets/img/2026-dec-holiday/20261216_185543.jpg" alt="Club member arriving for the holiday gathering" width="2252" height="4000" loading="lazy" decoding="async">
+  <a class="rarc-holiday-tile rarc-holiday-portrait" href="/assets/img/2026-dec-holiday/20261216_185543.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Ron makes a grand entrance">
+    <img src="/assets/img/2026-dec-holiday/20261216_185543.jpg" alt="Ron makes a grand entrance" width="2252" height="4000" loading="lazy" decoding="async">
   </a>
-  <a class="rarc-holiday-tile rarc-holiday-portrait" href="/assets/img/2026-dec-holiday/20261216_185944.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Club member at Frank's Pizza">
-    <img src="/assets/img/2026-dec-holiday/20261216_185944.jpg" alt="Club member at Frank's Pizza" width="2252" height="4000" loading="lazy" decoding="async">
+  <a class="rarc-holiday-tile rarc-holiday-portrait" href="/assets/img/2026-dec-holiday/20261216_185944.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Peter">
+    <img src="/assets/img/2026-dec-holiday/20261216_185944.jpg" alt="Peter" width="2252" height="4000" loading="lazy" decoding="async">
   </a>
-  <a class="rarc-holiday-tile rarc-holiday-wide" href="/assets/img/2026-dec-holiday/20261216_191554.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Two attendees enjoying the evening together">
-    <img src="/assets/img/2026-dec-holiday/20261216_191554.jpg" alt="Two attendees enjoying the evening together" width="4000" height="2252" loading="lazy" decoding="async">
+  <a class="rarc-holiday-tile rarc-holiday-wide" href="/assets/img/2026-dec-holiday/20261216_191554.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Werner">
+    <img src="/assets/img/2026-dec-holiday/20261216_191554.jpg" alt="Werner" width="4000" height="2252" loading="lazy" decoding="async">
   </a>
-  <a class="rarc-holiday-tile rarc-holiday-wide" href="/assets/img/2026-dec-holiday/20261216_194936.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Two attendees at the dinner table">
-    <img src="/assets/img/2026-dec-holiday/20261216_194936.jpg" alt="Two attendees at the dinner table" width="4000" height="2252" loading="lazy" decoding="async">
+  <a class="rarc-holiday-tile rarc-holiday-wide" href="/assets/img/2026-dec-holiday/20261216_194936.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Ron and Bob">
+    <img src="/assets/img/2026-dec-holiday/20261216_194936.jpg" alt="Ron and Bob" width="4000" height="2252" loading="lazy" decoding="async">
   </a>
-  <a class="rarc-holiday-tile rarc-holiday-portrait" href="/assets/img/2026-dec-holiday/20261216_191359.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Club member arriving at the restaurant">
-    <img src="/assets/img/2026-dec-holiday/20261216_191359.jpg" alt="Club member arriving at the restaurant" width="2252" height="4000" loading="lazy" decoding="async">
+  <a class="rarc-holiday-tile rarc-holiday-portrait" href="/assets/img/2026-dec-holiday/20261216_191359.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Werner">
+    <img src="/assets/img/2026-dec-holiday/20261216_191359.jpg" alt="Werner" width="2252" height="4000" loading="lazy" decoding="async">
   </a>
-  <a class="rarc-holiday-tile rarc-holiday-portrait" href="/assets/img/2026-dec-holiday/20261216_194228.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Two club members posing for a photo">
-    <img src="/assets/img/2026-dec-holiday/20261216_194228.jpg" alt="Two club members posing for a photo" width="2252" height="4000" loading="lazy" decoding="async">
+  <a class="rarc-holiday-tile rarc-holiday-portrait" href="/assets/img/2026-dec-holiday/20261216_194228.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Avanti and Ron">
+    <img src="/assets/img/2026-dec-holiday/20261216_194228.jpg" alt="Avanti and Ron" width="2252" height="4000" loading="lazy" decoding="async">
   </a>
-  <a class="rarc-holiday-tile rarc-holiday-portrait" href="/assets/img/2026-dec-holiday/20261216_194246.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Attendees gathered near the dinner table">
-    <img src="/assets/img/2026-dec-holiday/20261216_194246.jpg" alt="Attendees gathered near the dinner table" width="2252" height="4000" loading="lazy" decoding="async">
+  <a class="rarc-holiday-tile rarc-holiday-portrait" href="/assets/img/2026-dec-holiday/20261216_194246.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Maurice, Ron, and Peter">
+    <img src="/assets/img/2026-dec-holiday/20261216_194246.jpg" alt="Maurice, Ron, and Peter" width="2252" height="4000" loading="lazy" decoding="async">
   </a>
-  <a class="rarc-holiday-tile rarc-holiday-portrait" href="/assets/img/2026-dec-holiday/20261216_201932.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Club member enjoying dinner">
-    <img src="/assets/img/2026-dec-holiday/20261216_201932.jpg" alt="Club member enjoying dinner" width="2252" height="4000" loading="lazy" decoding="async">
+  <a class="rarc-holiday-tile rarc-holiday-portrait" href="/assets/img/2026-dec-holiday/20261216_201932.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Jim">
+    <img src="/assets/img/2026-dec-holiday/20261216_201932.jpg" alt="Jim" width="2252" height="4000" loading="lazy" decoding="async">
   </a>
   <a class="rarc-holiday-tile rarc-holiday-wide" href="/assets/img/2026-dec-holiday/20261216_200152.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Another group photo from the holiday dinner">
     <img src="/assets/img/2026-dec-holiday/20261216_200152.jpg" alt="Another group photo from the holiday dinner" width="4000" height="2252" loading="lazy" decoding="async">
