@@ -216,8 +216,6 @@ html.rarc-holiday-modal-open { overflow: hidden; }
 }
 </style>
 
-<p class="rarc-holiday-gallery-hint">18 photos &middot; Select any photo to enlarge it and browse the entire gallery.</p>
-
 <div class="rarc-holiday-gallery" id="rarc-holiday-gallery">
   <a class="rarc-holiday-tile rarc-holiday-feature" href="/assets/img/2026-dec-holiday/20261216_200151.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Club members gathered around the dinner table">
     <img src="/assets/img/2026-dec-holiday/20261216_200151.jpg" alt="Club members gathered around the dinner table" width="4000" height="2252" loading="lazy" decoding="async">
