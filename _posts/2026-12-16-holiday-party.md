@@ -46,7 +46,8 @@ The holiday dinner was a fitting way to close out 2026 and celebrate the friends
 .rarc-holiday-feature { grid-column: span 12; }
 .rarc-holiday-wide { grid-column: span 6; }
 .rarc-holiday-portrait { grid-column: span 3; }
-.rarc-holiday-detail { grid-column: span 4; }
+.rarc-holiday-portrait-thirds { grid-column: span 4; }
+.rarc-holiday-detail { grid-column: span 6; }
 .rarc-holiday-gallery .rarc-holiday-tile img {
   display: block;
   width: 100%;
@@ -90,9 +91,10 @@ The holiday dinner was a fitting way to close out 2026 and celebrate the friends
   margin-bottom: .65rem;
 }
 @media (max-width: 575px) {
-  .rarc-holiday-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .rarc-holiday-feature, .rarc-holiday-wide, .rarc-holiday-detail { grid-column: span 2; }
-  .rarc-holiday-portrait { grid-column: span 1; }
+  .rarc-holiday-gallery { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .rarc-holiday-feature, .rarc-holiday-wide, .rarc-holiday-detail { grid-column: span 6; }
+  .rarc-holiday-portrait { grid-column: span 3; }
+  .rarc-holiday-portrait-thirds { grid-column: span 2; }
   .rarc-holiday-tile { border-radius: 7px; }
 }
 
@@ -219,7 +221,7 @@ html.rarc-holiday-modal-open { overflow: hidden; }
 <div class="rarc-holiday-gallery" id="rarc-holiday-gallery">
   <a class="rarc-holiday-tile rarc-holiday-feature" href="/assets/img/2026-dec-holiday/20261216_200151.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Club members gathered around the dinner table">
     <img src="/assets/img/2026-dec-holiday/20261216_200151.jpg" alt="Club members gathered around the dinner table" width="4000" height="2252" loading="lazy" decoding="async">
-    <span class="rarc-holiday-feature-label" aria-hidden="true">Holiday dinner <span>18 photos&nbsp; ↗</span></span>
+    <span class="rarc-holiday-feature-label" aria-hidden="true">Holiday dinner <span>16 photos&nbsp; ↗</span></span>
   </a>
   <a class="rarc-holiday-tile rarc-holiday-wide" href="/assets/img/2026-dec-holiday/20261216_191048.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Frank's Pizza storefront on the evening of the party">
     <img src="/assets/img/2026-dec-holiday/20261216_191048.jpg" alt="Frank's Pizza storefront on the evening of the party" width="4000" height="2252" loading="lazy" decoding="async">
@@ -227,16 +229,13 @@ html.rarc-holiday-modal-open { overflow: hidden; }
   <a class="rarc-holiday-tile rarc-holiday-wide" href="/assets/img/2026-dec-holiday/20261216_191124.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Ron and Bob">
     <img src="/assets/img/2026-dec-holiday/20261216_191124.jpg" alt="Ron and Bob" width="4000" height="2252" loading="lazy" decoding="async">
   </a>
-  <a class="rarc-holiday-tile rarc-holiday-portrait" href="/assets/img/2026-dec-holiday/20261216_184838.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Jim">
-    <img src="/assets/img/2026-dec-holiday/20261216_184838.jpg" alt="Jim" width="2252" height="4000" loading="lazy" decoding="async">
-  </a>
-  <a class="rarc-holiday-tile rarc-holiday-portrait" href="/assets/img/2026-dec-holiday/20261216_184945.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Jim">
+  <a class="rarc-holiday-tile rarc-holiday-portrait rarc-holiday-portrait-thirds" href="/assets/img/2026-dec-holiday/20261216_184945.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Jim">
     <img src="/assets/img/2026-dec-holiday/20261216_184945.jpg" alt="Jim" width="2252" height="4000" loading="lazy" decoding="async">
   </a>
-  <a class="rarc-holiday-tile rarc-holiday-portrait" href="/assets/img/2026-dec-holiday/20261216_185543.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Ron makes a grand entrance">
+  <a class="rarc-holiday-tile rarc-holiday-portrait rarc-holiday-portrait-thirds" href="/assets/img/2026-dec-holiday/20261216_185543.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Ron makes a grand entrance">
     <img src="/assets/img/2026-dec-holiday/20261216_185543.jpg" alt="Ron makes a grand entrance" width="2252" height="4000" loading="lazy" decoding="async">
   </a>
-  <a class="rarc-holiday-tile rarc-holiday-portrait" href="/assets/img/2026-dec-holiday/20261216_185944.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Peter">
+  <a class="rarc-holiday-tile rarc-holiday-portrait rarc-holiday-portrait-thirds" href="/assets/img/2026-dec-holiday/20261216_185944.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Peter">
     <img src="/assets/img/2026-dec-holiday/20261216_185944.jpg" alt="Peter" width="2252" height="4000" loading="lazy" decoding="async">
   </a>
   <a class="rarc-holiday-tile rarc-holiday-wide" href="/assets/img/2026-dec-holiday/20261216_191554.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Werner">
@@ -256,9 +255,6 @@ html.rarc-holiday-modal-open { overflow: hidden; }
   </a>
   <a class="rarc-holiday-tile rarc-holiday-portrait" href="/assets/img/2026-dec-holiday/20261216_201932.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Jim">
     <img src="/assets/img/2026-dec-holiday/20261216_201932.jpg" alt="Jim" width="2252" height="4000" loading="lazy" decoding="async">
-  </a>
-  <a class="rarc-holiday-tile rarc-holiday-wide" href="/assets/img/2026-dec-holiday/20261216_200152.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Another group photo from the holiday dinner">
-    <img src="/assets/img/2026-dec-holiday/20261216_200152.jpg" alt="Another group photo from the holiday dinner" width="4000" height="2252" loading="lazy" decoding="async">
   </a>
   <a class="rarc-holiday-tile rarc-holiday-wide" href="/assets/img/2026-dec-holiday/20261216_195958.jpg" target="_blank" rel="noopener noreferrer" aria-label="View photo: Assorted pizzas on the dinner table">
     <img src="/assets/img/2026-dec-holiday/20261216_195958.jpg" alt="Assorted pizzas on the dinner table" width="4000" height="2252" loading="lazy" decoding="async">
